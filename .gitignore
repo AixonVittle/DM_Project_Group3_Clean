@@ -14,9 +14,9 @@ external_models/medbert-base-wwm-chinese/
 external_models/*/pytorch_model.bin
 external_models/*/model.safetensors
 
-# Third-party medical dialogue data are not redistributed until the upstream
-# terms have been verified. See DATA_ACCESS.md and
-# 00_manifest/PROVENANCE_AND_LICENSE.md.
+# Dialogue-bearing data are distributed through the GitHub dataset-v1 Release
+# rather than committed directly to Git history. See dataset/README.md,
+# DATA_ACCESS.md, and 00_manifest/PROVENANCE_AND_LICENSE.md.
 01_raw_inputs/
 02_processed_data/
 05_experiments/derived_bio/

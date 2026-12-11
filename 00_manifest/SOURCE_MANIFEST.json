@@ -149,5 +149,13 @@
     },
     "over_512_records": 0
   },
-  "license_note": "The local IMCS21 materials do not state an explicit redistribution license. Confirm upstream terms before publishing the package."
+  "license_note": "The local IMCS21 materials do not state an explicit redistribution license. The dataset-v1 release preserves attribution and does not relicense upstream data. Confirm and follow the upstream terms.",
+  "dataset_release": {
+    "tag": "dataset-v1",
+    "url": "https://github.com/AixonVittle/DM_Project_Group3_Clean/releases/tag/dataset-v1",
+    "asset": "DM_Project_Group3_Dataset.zip",
+    "bytes": 44194687,
+    "sha256": "9f9e9ccd3d77d782c5ca5a74539f3580e77c6e2664b1848ffa6cec636c88b749",
+    "contains_private_hospital_records": false
+  }
 }

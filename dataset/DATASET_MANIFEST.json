@@ -1,0 +1,285 @@
+{
+  "artifact": "group3-data-mining-dataset-release-v1",
+  "release_tag": "dataset-v1",
+  "repository": "https://github.com/AixonVittle/DM_Project_Group3_Clean",
+  "created_on": "2026-12-11",
+  "data_classification": {
+    "private_hospital_records": false,
+    "unpublished_patient_documents": false,
+    "public_benchmark_data": true,
+    "simulated_linkage_candidate_pool": true
+  },
+  "upstream_sources": {
+    "IMCS21": {
+      "url": "https://github.com/lemuria-wchen/imcs21",
+      "license": "Not stated in the local delivery; upstream terms apply."
+    },
+    "ReMeDi": {
+      "paper": "https://arxiv.org/abs/2109.00430",
+      "distribution": "https://drive.google.com/drive/folders/1nxVEci21eU5KSejiWM4fwRlRELvkncpe?usp=sharing",
+      "license": "MIT, as stated in the upstream ReMeDi README."
+    }
+  },
+  "evaluation_scope": {
+    "authoritative_test": "corrected-v2",
+    "blind_holdout": false,
+    "labels": "single-annotator manually reviewed spans",
+    "linkage": "fixed simulated candidate pool; no real-patient claim"
+  },
+  "totals": {
+    "files_before_generated_docs": 41,
+    "bytes_before_generated_docs": 347060270
+  },
+  "files": [
+    {
+      "path": "raw/IMCS21/dataset/dev.json",
+      "bytes": 14762499,
+      "sha256": "e1c354383a9b3769015411651ad362ce4bd8fb4944cf46fe1114b474ab9bee80",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\IMCS21\\dataset\\dev.json"
+    },
+    {
+      "path": "raw/IMCS21/dataset/symptom_norm.csv",
+      "bytes": 3845,
+      "sha256": "02976d712950cbed9e36918508572a7967ff6b6e9ee82cd03b436f9d59210232",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\IMCS21\\dataset\\symptom_norm.csv"
+    },
+    {
+      "path": "raw/IMCS21/dataset/test.json",
+      "bytes": 14528528,
+      "sha256": "f199417a41dc25525f58c2822c3620240cda0df97c2275cbba03387ce09e2ca2",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\IMCS21\\dataset\\test.json"
+    },
+    {
+      "path": "raw/IMCS21/dataset/test_input.json",
+      "bytes": 5984788,
+      "sha256": "46ee2e8bbffdc722cad7b813e5d8223c5842904924a164faaf0db523e7c0f09d",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\IMCS21\\dataset\\test_input.json"
+    },
+    {
+      "path": "raw/IMCS21/dataset/train.json",
+      "bytes": 43441711,
+      "sha256": "2760c987d0f438785992ed7e7a622ea1a45ad9231506f4f926e8dce840d3d117",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\IMCS21\\dataset\\train.json"
+    },
+    {
+      "path": "raw/IMCS21/imcs21.rar",
+      "bytes": 4587870,
+      "sha256": "779e75f2e8969a58e2e3e144dca66f8ea536112750fdabc187bea9aff4660fef",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\IMCS21\\imcs21.rar"
+    },
+    {
+      "path": "raw/ReMeDi/ReMeDi-base.json",
+      "bytes": 16596996,
+      "sha256": "b27b6b1222255cc87cbc6cc0fb6ce7de98e0b6341f5ea61892bb92f247383458",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\ReMeDi\\ReMeDi-base.json"
+    },
+    {
+      "path": "raw/ReMeDi/ReMeDi-README.md",
+      "bytes": 4226,
+      "sha256": "6e7e674401000e838b33aac6b3202655df821baaeab554e4e16c3e2f53f73400",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\ReMeDi\\ReMeDi-README.md"
+    },
+    {
+      "path": "processed/dev.jsonl",
+      "bytes": 9500087,
+      "sha256": "da25739a10ccabf1c1e234f30ddb0c13ac0c1bd114d48b9c4c518d6398d628aa",
+      "source_path": "E:\\FYP\\DM_Project\\02_processed_data\\dev.jsonl"
+    },
+    {
+      "path": "processed/test.jsonl",
+      "bytes": 10015032,
+      "sha256": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76",
+      "source_path": "E:\\FYP\\DM_Project\\02_processed_data\\test.jsonl"
+    },
+    {
+      "path": "processed/train.jsonl",
+      "bytes": 29628369,
+      "sha256": "3a427b972aef3d63c4d4d74c61327f249929c36d88e559d32083c04d744e109e",
+      "source_path": "E:\\FYP\\DM_Project\\02_processed_data\\train.jsonl"
+    },
+    {
+      "path": "annotations/FROZEN_SINGLE_ANNOTATOR_LABELS/dev.jsonl",
+      "bytes": 5277854,
+      "sha256": "363e608797a5d6a95a42c59ac67c8eee9acbfeb57e3e5536d59bd6bd37aec12f",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\FROZEN_SINGLE_ANNOTATOR_LABELS\\dev.jsonl"
+    },
+    {
+      "path": "annotations/FROZEN_SINGLE_ANNOTATOR_LABELS/DUPLICATE_SEMANTIC_CORRECTIONS.jsonl",
+      "bytes": 5535,
+      "sha256": "300dfb6e5b20004656052ed1a71e671fec7f655914f3dd99888d9cf86737b430",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\FROZEN_SINGLE_ANNOTATOR_LABELS\\DUPLICATE_SEMANTIC_CORRECTIONS.jsonl"
+    },
+    {
+      "path": "annotations/FROZEN_SINGLE_ANNOTATOR_LABELS/LABEL_SIDECAR_MANIFEST.json",
+      "bytes": 2649,
+      "sha256": "016063c352d6ca6b82fc4d81b7f34214f403ce56c8f6da22450e05a26044d4fc",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\FROZEN_SINGLE_ANNOTATOR_LABELS\\LABEL_SIDECAR_MANIFEST.json"
+    },
+    {
+      "path": "annotations/FROZEN_SINGLE_ANNOTATOR_LABELS/test.jsonl",
+      "bytes": 5558253,
+      "sha256": "debbbd5e81ce8adc2289fe534c730b9b27dbcf80ebd1984e5969aac1f0004567",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\FROZEN_SINGLE_ANNOTATOR_LABELS\\test.jsonl"
+    },
+    {
+      "path": "annotations/FROZEN_SINGLE_ANNOTATOR_LABELS/train.jsonl",
+      "bytes": 16374734,
+      "sha256": "6e76885432a28d50243d46d85a8ac576d9977b5d146fd5ad00eb213543f4e717",
+      "source_path": "E:\\FYP\\DM_Course_Project\\01_raw_inputs\\FROZEN_SINGLE_ANNOTATOR_LABELS\\train.jsonl"
+    },
+    {
+      "path": "annotations/TEST_LABEL_CORRECTIONS_V2.csv",
+      "bytes": 16282,
+      "sha256": "85602d52b5b0134df704d0db90b1f1666e424a78ca9921b4d9759258f398d3af",
+      "source_path": "E:\\FYP\\DM_Project_Group3\\04_Audit_Evidence\\TEST_LABEL_CORRECTIONS_V2.csv"
+    },
+    {
+      "path": "derived/derived_bio/dev_bert_bio.jsonl",
+      "bytes": 14812821,
+      "sha256": "17ed78706dbe3a4b1ca11b00a67c8a64c756a89217fc4c85cdc41e7800ce6fdf",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_bio\\dev_bert_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_bio/dev_char_bio.jsonl",
+      "bytes": 8617694,
+      "sha256": "0d14196c5d9db3bde3a1e842d4f2adb1b945ca3cc7ab507665041bfc3b8286ee",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_bio\\dev_char_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_bio/label_map.json",
+      "bytes": 1133,
+      "sha256": "35edeb4aaf94cd834dc550808cd9ab4eff500de80c01f828ffd87f796c82ae20",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_bio\\label_map.json"
+    },
+    {
+      "path": "derived/derived_bio/test_bert_bio.jsonl",
+      "bytes": 15422847,
+      "sha256": "8368c023601da85489f307c70d960a0552fd14dbcd8e342d55a4e4b1899b56f3",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_bio\\test_bert_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_bio/test_char_bio.jsonl",
+      "bytes": 8981842,
+      "sha256": "841ec4952e660332cb476e9f2d5e16f60d1cb7f164cb836cdce8b1bb1e405c6f",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_bio\\test_char_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_bio/train_bert_bio.jsonl",
+      "bytes": 46159452,
+      "sha256": "13868c1d2f5ee03fbfeb97037203532338b3570d4411dc7f80d921d0831a7a1c",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_bio\\train_bert_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_bio/train_char_bio.jsonl",
+      "bytes": 26866295,
+      "sha256": "2da8fd10ea1feb03890148b180f78b1c744e65d0ebc2f46ebc16a58355863bd3",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_bio\\train_char_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_context/dev_span_context.jsonl",
+      "bytes": 2839325,
+      "sha256": "495e2f2e803da7fd3cc0ca255afa6ef8ebe15a3d60c636d8e8051cc650513072",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_context\\dev_span_context.jsonl"
+    },
+    {
+      "path": "derived/derived_context/manifest.json",
+      "bytes": 1326,
+      "sha256": "8752cfd1059aa864a18675a1cbd49296b828b701532295039ed15151d864b976",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_context\\manifest.json"
+    },
+    {
+      "path": "derived/derived_context/test_span_context.jsonl",
+      "bytes": 2943036,
+      "sha256": "ed3a31cb20620fdbd8069dc5dcff09302349beb16168d2bd9e2157acf2ba8d53",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_context\\test_span_context.jsonl"
+    },
+    {
+      "path": "derived/derived_context/train_span_context.jsonl",
+      "bytes": 8877138,
+      "sha256": "2d356ad52eb69a31ef4bc80b3be205457d56a06d04b71dead86de94237100673",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_context\\train_span_context.jsonl"
+    },
+    {
+      "path": "derived/derived_linkage/imcs_dialogue_metadata.jsonl",
+      "bytes": 4113682,
+      "sha256": "b24cb0955f3f2cd2eb002fdb15ab033e27f117eb5b851257fc24000a6f1d8ebb",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_linkage\\imcs_dialogue_metadata.jsonl"
+    },
+    {
+      "path": "derived/derived_linkage/manifest.json",
+      "bytes": 691,
+      "sha256": "c08d483609d7cc75fc9beff42e74a6878d5cbacc77e3dfeda664c106bae902ba",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_linkage\\manifest.json"
+    },
+    {
+      "path": "derived/derived_test_corrected_v2/test_bert_bio.jsonl",
+      "bytes": 15420827,
+      "sha256": "d165608add076a09bcefaf2cd024d848d26e364e06f4cb77ec1fb27b7b1f4ade",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_test_corrected_v2\\test_bert_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_test_corrected_v2/test_char_bio.jsonl",
+      "bytes": 8981343,
+      "sha256": "02b7156ec469f936f988d090a08177f289c3904ce2f165525a541ddd9f3ef813",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_test_corrected_v2\\test_char_bio.jsonl"
+    },
+    {
+      "path": "derived/derived_test_corrected_v2/test_span_context.jsonl",
+      "bytes": 2938968,
+      "sha256": "958de7b9193755664aa189054cbfc5393b6f30e87cb36fe7ec1288dccd73a521",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_test_corrected_v2\\test_span_context.jsonl"
+    },
+    {
+      "path": "derived/derived_test_corrected_v2/test_tokenizer_span_audit.jsonl",
+      "bytes": 3741889,
+      "sha256": "3659b30e6ab50b5ca5f6a61f0ae670a294df6466ad551c7fa4b143250cdce20e",
+      "source_path": "E:\\FYP\\DM_Course_Project\\05_experiments\\derived_test_corrected_v2\\test_tokenizer_span_audit.jsonl"
+    },
+    {
+      "path": "manifests/course/DATA_DICTIONARY.md",
+      "bytes": 16931,
+      "sha256": "c0a0976581b3f249f8ca39b8233523991e4c193a07122e9c566815ed23e89730",
+      "source_path": "E:\\FYP\\DM_Course_Project\\00_manifest\\DATA_DICTIONARY.md"
+    },
+    {
+      "path": "manifests/course/PROVENANCE_AND_LICENSE.md",
+      "bytes": 7611,
+      "sha256": "27c4ef854592691556cdab9eeaf3bda38909de9065c8282feba6f850b5129dcd",
+      "source_path": "E:\\FYP\\DM_Course_Project\\00_manifest\\PROVENANCE_AND_LICENSE.md"
+    },
+    {
+      "path": "manifests/course/SOURCE_MANIFEST.json",
+      "bytes": 14759,
+      "sha256": "a4c7a990100395e631be306983e3a4c178e4e6e9a27bbaf3f88797c67dbf25c0",
+      "source_path": "E:\\FYP\\DM_Course_Project\\00_manifest\\SOURCE_MANIFEST.json"
+    },
+    {
+      "path": "manifests/project/DATA_DICTIONARY.md",
+      "bytes": 2742,
+      "sha256": "f13d45e3badf5825b855036f343db57a56f6a7241b7e641488815fb2b0e35cc6",
+      "source_path": "E:\\FYP\\DM_Project\\00_manifest\\DATA_DICTIONARY.md"
+    },
+    {
+      "path": "manifests/project/EXPERIMENT_PROTOCOL_CORRECTED_V2.json",
+      "bytes": 1535,
+      "sha256": "5f3113a0856a8b3a474d766d16bcbcfb98ead622c1ce4823de9b410ca6288c25",
+      "source_path": "E:\\FYP\\DM_Project\\00_manifest\\EXPERIMENT_PROTOCOL_CORRECTED_V2.json"
+    },
+    {
+      "path": "manifests/project/PROVENANCE_AND_LICENSE.md",
+      "bytes": 1742,
+      "sha256": "3fdd243e8209009ebeb1cc51043928e6dd5f3d1fcee6a66b3a7d77603602cabf",
+      "source_path": "E:\\FYP\\DM_Project\\00_manifest\\PROVENANCE_AND_LICENSE.md"
+    },
+    {
+      "path": "manifests/project/SOURCE_MANIFEST.json",
+      "bytes": 5383,
+      "sha256": "34de5a735d789ab1db9e99726018ef4d1e8ffe0e6c0751981a74dffe86e78ed4",
+      "source_path": "E:\\FYP\\DM_Project\\00_manifest\\SOURCE_MANIFEST.json"
+    }
+  ],
+  "generated_files": [
+    "CHECKSUMS.sha256",
+    "README.md"
+  ]
+}

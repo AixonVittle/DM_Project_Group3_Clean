@@ -16,7 +16,23 @@
 ## Licensing
 
 The local IMCS21 materials do not state an explicit redistribution license. The license scope should be confirmed with the data provider before submission or public sharing.
-ReMeDi materials are governed by the documentation in its upstream repository. This project does not relicense upstream data.
+ReMeDi is identified as MIT-licensed in its upstream README. This project does
+not relicense either upstream dataset.
+
+## Public Dataset Release
+
+The project-generated reproducibility package is distributed as a GitHub
+Release asset:
+
+<https://github.com/AixonVittle/DM_Project_Group3_Clean/releases/tag/dataset-v1>
+
+The release contains copies of the publicly distributed benchmark inputs,
+frozen single-annotator IPI annotations, processed records, and derived
+artifacts. It does not contain private hospital records, unpublished patient
+documents, or real patient linkage keys. The archive includes a manifest and
+per-file SHA-256 checksums. The code repository is kept lightweight by
+distributing dialogue-bearing files through the release rather than committing
+them directly to Git history.
 
 ## Scope
 

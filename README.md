@@ -36,11 +36,10 @@ with span-boundary ambiguity, especially among `AGE`, `DURATION`, and
 | Path | Content |
 |---|---|
 | `00_manifest/` | Data dictionary, provenance, protocol, and source manifest |
-| `01_raw_inputs/` | Data-placement directory; third-party dialogue files are not redistributed |
-| `02_processed_data/` | Data-placement directory; processed dialogue records are not redistributed |
+| `dataset/` | Dataset-release documentation, manifest, checksums, and verification instructions |
 | `03_preprocessing_code/` | Preprocessing, derivation, and audit code |
 | `04_audit_reports/` | Selected non-sensitive label, tokenizer, duplicate, and distribution audits |
-| `05_experiments/derived_*` | Derived-data code contract; dialogue-bearing files require local regeneration |
+| `05_experiments/derived_*` | Derived-data code contract; the released derived files are in the dataset asset |
 | `05_experiments/final_test_results_corrected_v2/` | Frozen final results |
 | `05_experiments/evaluation_code/` | Shared evaluation, verification, and formal test code |
 | `05_experiments/rq1_code/` | Classification experiment code |
@@ -48,18 +47,32 @@ with span-boundary ambiguity, especially among `AGE`, `DURATION`, and
 | `05_experiments/rq3_code/` | Link-analysis experiment code |
 | `external_models/` | Model-placement instructions; model weights are not included |
 
-## Data Availability
+## Dataset Release
 
-The original and processed medical-dialogue records are deliberately excluded
-from this public repository. The official IMCS21 repositories do not provide
-an explicit redistribution license, and the ReMeDi records remain subject to
-their upstream terms. `DATA_ACCESS.md` records the official sources and the
-required local directory layout. Researchers who obtain the data under the
-upstream terms can regenerate the derived files with the included code.
+The public benchmark data, frozen single-annotator IPI annotations, processed
+records, derived experiment files, and provenance manifests are distributed as
+one GitHub Release asset:
 
-Aggregate metrics, result tables, audit metadata, and verification code are
-included so that the reported conclusions can be inspected without publishing
-patient-doctor dialogue text.
+**https://github.com/AixonVittle/DM_Project_Group3_Clean/releases/tag/dataset-v1**
+
+The archive is **42.15 MiB** with SHA-256:
+
+```text
+9f9e9ccd3d77d782c5ca5a74539f3580e77c6e2664b1848ffa6cec636c88b749
+```
+
+This package contains publicly distributed benchmark dialogue data and
+project-generated derived artifacts. It does not contain private hospital
+records, unpublished patient documents, or real patient linkage keys.
+
+The upstream datasets are not relicensed by this project. IMCS21 and ReMeDi
+remain subject to their original providers' terms and should be cited through
+their original publications. See `dataset/README.md`, `dataset/CHECKSUMS.sha256`,
+`dataset/DATASET_MANIFEST.json`, and `DATA_ACCESS.md`.
+
+The dataset files are kept in a Release asset rather than committed directly to
+Git history so that the code repository remains lightweight while the complete
+reproducibility package is still publicly downloadable.
 
 ## Environment
 
@@ -104,8 +117,9 @@ in real time.
 
 ## Reproduce the Frozen Verification
 
-Place the licensed source and processed files in the directory layout described
-by `DATA_ACCESS.md`, then run:
+Download `DM_Project_Group3_Dataset.zip` from the dataset release, extract it,
+and place the released directories in the layout described by
+`DATA_ACCESS.md`. Then run:
 
 The frozen result verification does not require retraining:
 
@@ -121,11 +135,11 @@ The expected verification record is:
 
 ## Data Sources and Licensing
 
-The project uses IMCS21 and ReMeDi records under their upstream terms. The
-local IMCS21 materials do not contain an explicit redistribution statement;
-therefore, users must confirm the provider's terms before further
-redistributing raw or processed medical dialogue records. ReMeDi is subject
-to the terms in its upstream distribution.
+The project uses publicly distributed IMCS21 and ReMeDi records under their
+upstream terms. The local IMCS21 materials do not contain an explicit
+redistribution statement; the release therefore preserves the original
+provider attribution and does not relicense those records. ReMeDi is identified
+as MIT-licensed in its upstream README.
 
 Official source references and checksums are recorded in:
 
