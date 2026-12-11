@@ -15,7 +15,9 @@
 
 ## Licensing
 
-The local IMCS21 materials do not state an explicit redistribution license. The license scope should be confirmed with the data provider before submission or public sharing.
+The local IMCS21 materials do not state an explicit redistribution license.
+The public release therefore preserves provider attribution and does not
+relicense the upstream materials; users must follow the provider's terms.
 ReMeDi is identified as MIT-licensed in its upstream README. This project does
 not relicense either upstream dataset.
 

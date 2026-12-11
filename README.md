@@ -90,7 +90,7 @@ retraining is required.
 
 ## Self-Contained Tests
 
-The formal test suite does not require licensed dialogue data or model weights:
+The formal test suite does not require the released dialogue files or model weights:
 
 ```powershell
 python -B -m unittest discover -s .\05_experiments\evaluation_code\tests -p "test_*.py" -v

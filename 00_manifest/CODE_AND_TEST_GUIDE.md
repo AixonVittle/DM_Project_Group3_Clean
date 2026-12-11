@@ -157,19 +157,21 @@ Dev model-selection evidence from the corrected-v2 test evaluation.
 ## Data and Model Assumptions
 
 - IMCS21 and ReMeDi are obtained under their upstream terms and are not
-  redistributed in the lightweight submission ZIP.
-- Processed dialogue-bearing files and model checkpoints are excluded from the
-  public repository when their terms or size make redistribution inappropriate.
+  duplicated in the lightweight submission ZIP.
+- Dialogue-bearing files are distributed through the `dataset-v1` Release
+  asset so that the code repository remains lightweight; model checkpoints are
+  excluded because of their size.
 - The expected model directories are documented in
   `05_Documentation/external_models_README.md`.
 - Aggregate metrics and audit metadata are included so the reported conclusions
-  can be inspected without publishing patient-doctor dialogue text.
+  can be inspected without committing dialogue text directly to the repository
+  history.
 
 ## Reproducibility Boundary
 
 The lightweight tests verify the evaluation contract and source syntax. They do
 not re-run preprocessing, retrain models, or recreate the report figures. A full
-reproduction requires the licensed datasets, pretrained model weights, and the
-directory layout documented in the repository. The frozen verification checks
-the submitted predictions and aggregate metrics against the recorded expected
-values.
+reproduction requires the released benchmark datasets, pretrained model
+weights, and the directory layout documented in the repository. The frozen
+verification checks the submitted predictions and aggregate metrics against
+the recorded expected values.
