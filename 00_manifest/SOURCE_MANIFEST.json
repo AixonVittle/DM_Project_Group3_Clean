@@ -1,0 +1,153 @@
+{
+  "artifact": "course-package-source-manifest-v2",
+  "raw_inputs": [
+    {
+      "path": "01_raw_inputs/FROZEN_SINGLE_ANNOTATOR_LABELS/dev.jsonl",
+      "bytes": 5277854,
+      "sha256": "363e608797a5d6a95a42c59ac67c8eee9acbfeb57e3e5536d59bd6bd37aec12f"
+    },
+    {
+      "path": "01_raw_inputs/FROZEN_SINGLE_ANNOTATOR_LABELS/DUPLICATE_SEMANTIC_CORRECTIONS.jsonl",
+      "bytes": 5535,
+      "sha256": "300dfb6e5b20004656052ed1a71e671fec7f655914f3dd99888d9cf86737b430"
+    },
+    {
+      "path": "01_raw_inputs/FROZEN_SINGLE_ANNOTATOR_LABELS/train.jsonl",
+      "bytes": 16374734,
+      "sha256": "6e76885432a28d50243d46d85a8ac576d9977b5d146fd5ad00eb213543f4e717"
+    },
+    {
+      "path": "01_raw_inputs/IMCS21/dataset/dev.json",
+      "bytes": 14762499,
+      "sha256": "e1c354383a9b3769015411651ad362ce4bd8fb4944cf46fe1114b474ab9bee80"
+    },
+    {
+      "path": "01_raw_inputs/IMCS21/dataset/symptom_norm.csv",
+      "bytes": 3845,
+      "sha256": "02976d712950cbed9e36918508572a7967ff6b6e9ee82cd03b436f9d59210232"
+    },
+    {
+      "path": "01_raw_inputs/IMCS21/dataset/test.json",
+      "bytes": 14528528,
+      "sha256": "f199417a41dc25525f58c2822c3620240cda0df97c2275cbba03387ce09e2ca2"
+    },
+    {
+      "path": "01_raw_inputs/IMCS21/dataset/train.json",
+      "bytes": 43441711,
+      "sha256": "2760c987d0f438785992ed7e7a622ea1a45ad9231506f4f926e8dce840d3d117"
+    },
+    {
+      "path": "01_raw_inputs/ReMeDi/ReMeDi-base.json",
+      "bytes": 16596996,
+      "sha256": "b27b6b1222255cc87cbc6cc0fb6ce7de98e0b6341f5ea61892bb92f247383458"
+    },
+    {
+      "path": "01_raw_inputs/ReMeDi/ReMeDi-README.md",
+      "bytes": 4226,
+      "sha256": "6e7e674401000e838b33aac6b3202655df821baaeab554e4e16c3e2f53f73400"
+    }
+  ],
+  "processed_data": [
+    {
+      "split": "train",
+      "path": "02_processed_data/train.jsonl",
+      "records": 40225,
+      "spans": 10646,
+      "bytes": 29628369,
+      "sha256": "3a427b972aef3d63c4d4d74c61327f249929c36d88e559d32083c04d744e109e"
+    },
+    {
+      "split": "dev",
+      "path": "02_processed_data/dev.jsonl",
+      "records": 13051,
+      "spans": 3383,
+      "bytes": 9500087,
+      "sha256": "da25739a10ccabf1c1e234f30ddb0c13ac0c1bd114d48b9c4c518d6398d628aa"
+    },
+    {
+      "split": "test",
+      "path": "02_processed_data/test.jsonl",
+      "records": 13717,
+      "spans": 3517,
+      "bytes": 10015032,
+      "sha256": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76"
+    }
+  ],
+  "derived_data": [
+    {
+      "path": "05_experiments/derived_bio/dev_bert_bio.jsonl",
+      "bytes": 14812821,
+      "sha256": "17ed78706dbe3a4b1ca11b00a67c8a64c756a89217fc4c85cdc41e7800ce6fdf"
+    },
+    {
+      "path": "05_experiments/derived_bio/dev_char_bio.jsonl",
+      "bytes": 8617694,
+      "sha256": "0d14196c5d9db3bde3a1e842d4f2adb1b945ca3cc7ab507665041bfc3b8286ee"
+    },
+    {
+      "path": "05_experiments/derived_bio/label_map.json",
+      "bytes": 1133,
+      "sha256": "35edeb4aaf94cd834dc550808cd9ab4eff500de80c01f828ffd87f796c82ae20"
+    },
+    {
+      "path": "05_experiments/derived_bio/train_bert_bio.jsonl",
+      "bytes": 46159452,
+      "sha256": "13868c1d2f5ee03fbfeb97037203532338b3570d4411dc7f80d921d0831a7a1c"
+    },
+    {
+      "path": "05_experiments/derived_bio/train_char_bio.jsonl",
+      "bytes": 26866295,
+      "sha256": "2da8fd10ea1feb03890148b180f78b1c744e65d0ebc2f46ebc16a58355863bd3"
+    },
+    {
+      "path": "05_experiments/derived_context/dev_span_context.jsonl",
+      "bytes": 2839325,
+      "sha256": "495e2f2e803da7fd3cc0ca255afa6ef8ebe15a3d60c636d8e8051cc650513072"
+    },
+    {
+      "path": "05_experiments/derived_context/train_span_context.jsonl",
+      "bytes": 8877138,
+      "sha256": "2d356ad52eb69a31ef4bc80b3be205457d56a06d04b71dead86de94237100673"
+    },
+    {
+      "path": "05_experiments/derived_linkage/imcs_dialogue_metadata.jsonl",
+      "bytes": 4113682,
+      "sha256": "b24cb0955f3f2cd2eb002fdb15ab033e27f117eb5b851257fc24000a6f1d8ebb"
+    },
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_bert_bio.jsonl",
+      "bytes": 15420827,
+      "sha256": "d165608add076a09bcefaf2cd024d848d26e364e06f4cb77ec1fb27b7b1f4ade"
+    },
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_char_bio.jsonl",
+      "bytes": 8981343,
+      "sha256": "02b7156ec469f936f988d090a08177f289c3904ce2f165525a541ddd9f3ef813"
+    },
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_span_context.jsonl",
+      "bytes": 2938968,
+      "sha256": "958de7b9193755664aa189054cbfc5393b6f30e87cb36fe7ec1288dccd73a521"
+    },
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_tokenizer_span_audit.jsonl",
+      "bytes": 3741889,
+      "sha256": "3659b30e6ab50b5ca5f6a61f0ae670a294df6466ad551c7fa4b143250cdce20e"
+    }
+  ],
+  "dataset_counts": {
+    "source_record_counts": {
+      "IMCS21": 52274,
+      "ReMeDi": 14719
+    },
+    "span_type_counts": {
+      "AGE": 3036,
+      "DURATION": 2134,
+      "REL_TIME": 10376,
+      "FAMILY": 483,
+      "OTHER_IPI": 1517
+    },
+    "over_512_records": 0
+  },
+  "license_note": "The local IMCS21 materials do not state an explicit redistribution license. Confirm upstream terms before publishing the package."
+}

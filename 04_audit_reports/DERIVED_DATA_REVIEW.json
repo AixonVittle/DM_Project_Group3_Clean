@@ -1,0 +1,56 @@
+{
+  "artifact": "derived-data-review-v2",
+  "review_status": "PASS_WITH_WARNINGS",
+  "summary": {
+    "records": 66993,
+    "spans": 17546,
+    "over_512_records": 0,
+    "partial_span_alignments": 1,
+    "missing_span_alignments": 0
+  },
+  "counts": {
+    "records_by_split": {
+      "train": 40225,
+      "dev": 13051,
+      "test": 13717
+    },
+    "spans_by_split": {
+      "train": 10646,
+      "dev": 3383,
+      "test": 3517
+    },
+    "span_context_by_split": {
+      "train": 10646,
+      "dev": 3383,
+      "test": 3517
+    }
+  },
+  "checks": {
+    "processed_rows": {
+      "status": "PASS"
+    },
+    "test_sha256": {
+      "status": "PASS",
+      "observed": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76",
+      "expected": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76"
+    },
+    "character_bio_length": {
+      "status": "PASS"
+    },
+    "wordpiece_bio_length": {
+      "status": "PASS"
+    },
+    "span_context_rows": {
+      "status": "PASS"
+    },
+    "truncation": {
+      "status": "PASS",
+      "over_512_records": 0
+    }
+  },
+  "warnings": [
+    "class_balance",
+    "single_annotator_labels",
+    "partial_token_alignment"
+  ]
+}

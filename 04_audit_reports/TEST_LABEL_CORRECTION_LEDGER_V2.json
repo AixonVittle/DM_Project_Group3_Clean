@@ -1,0 +1,29 @@
+{
+  "artifact": "test-label-correction-ledger-v2",
+  "status": "COMPLETED",
+  "scope": "post-test AGE/DURATION semantic correction",
+  "evaluation_kind": "post_test_label_corrected_evaluation",
+  "test_opened_before_correction": true,
+  "blind_holdout": false,
+  "corrected_test_run_count": 1,
+  "rerun_permitted": false,
+  "records": 13717,
+  "corrected_spans": 3517,
+  "changed_records": 33,
+  "changed_spans": 34,
+  "audit_action_counts": {
+    "relabel": 29,
+    "keep": 19,
+    "delete": 5
+  },
+  "unchanged": [
+    "text",
+    "non-span record metadata",
+    "Train/Dev data",
+    "model weights",
+    "hyperparameters",
+    "thresholds"
+  ],
+  "semantic_policy": "The corrected test is the first valid formal test after label correction. It is a post-correction evaluation, not a blind holdout.",
+  "corrections_file": "04_audit_reports/TEST_LABEL_CORRECTIONS_V2.csv"
+}

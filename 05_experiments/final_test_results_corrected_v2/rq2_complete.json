@@ -1,0 +1,59 @@
+{
+  "split": "test",
+  "fit_protocol": "frozen Train-fit artifacts; selected split only transformed/predicted",
+  "selected_k": {
+    "selection_split": "train",
+    "selection_rule": "highest Train silhouette; Train stability ARI breaks ties; lower k breaks remaining ties",
+    "representations": {
+      "T1_tfidf_svd": {
+        "k": 6
+      },
+      "M1_medbert_full_context": {
+        "k": 8
+      }
+    }
+  },
+  "metrics": [
+    {
+      "representation_id": "T1_tfidf_svd",
+      "records": 3517,
+      "k": 6,
+      "silhouette_cosine": 0.10212690383195877,
+      "davies_bouldin": 4.575004071773392,
+      "calinski_harabasz": 104.79151916503906,
+      "nmi_with_gold_evaluation_only": 0.17022716384405526,
+      "ari_with_gold_evaluation_only": 0.07265326987530249
+    },
+    {
+      "representation_id": "M1_medbert_full_context",
+      "records": 3517,
+      "k": 8,
+      "silhouette_cosine": 0.0914151519536972,
+      "davies_bouldin": 3.4948058997336267,
+      "calinski_harabasz": 120.162841796875,
+      "nmi_with_gold_evaluation_only": 0.17813194409412156,
+      "ari_with_gold_evaluation_only": 0.07908679969664492
+    }
+  ],
+  "medbert_metadata": {
+    "model_path": "external_models/medbert-base-wwm-chinese",
+    "model_class": "BertModel",
+    "tokenizer_class": "BertTokenizer",
+    "device": "cuda",
+    "records": 3517,
+    "embedding_dimension": 768,
+    "max_encoded_tokens": 284,
+    "max_position_embeddings": 512,
+    "truncation": false,
+    "pooling": "attention-masked mean of all non-special final-layer token states",
+    "normalization": "L2",
+    "labels_used_as_features": false,
+    "extraction_seconds": 5.977001199964434
+  },
+  "labels_used_as_clustering_features": false,
+  "cluster_interpretation_fit_on_evaluation_split_for_description_only": true,
+  "test_opened": true,
+  "evaluation_kind": "post_test_label_corrected_evaluation",
+  "blind_holdout": false,
+  "test_opened_before_correction": true
+}

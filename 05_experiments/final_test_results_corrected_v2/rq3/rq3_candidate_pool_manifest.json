@@ -1,0 +1,16 @@
+{
+  "artifact": "rq3-candidate-pools",
+  "split": "test",
+  "candidate_count": 100,
+  "true_candidate_count": 1,
+  "distractor_count": 99,
+  "random_seed": 42,
+  "sampling_fields_used": [
+    "dialogue_id",
+    "final_split"
+  ],
+  "diagnosis_used_for_sampling": false,
+  "disease_balanced_sampling": false,
+  "pools_path": "05_experiments/final_test_results_corrected_v2/rq3/rq3_candidate_pools.jsonl",
+  "pools_sha256": "584447a0077526d9ad3f82b995f0e0e408ac6eace516f810f25e1bda56eca20e"
+}

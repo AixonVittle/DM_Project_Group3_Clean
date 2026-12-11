@@ -1,0 +1,106 @@
+{
+  "artifact": "course-package-preprocessing-audit-v2",
+  "status": "PASS_WITH_DOCUMENTED_WARNINGS",
+  "dataset": "IMCS21 + ReMeDi",
+  "splits": {
+    "train": {
+      "records": 40225,
+      "records_with_spans": 7870,
+      "records_without_spans": 32355,
+      "spans": 10646,
+      "characters": 511836,
+      "max_text_length": 177,
+      "span_type_counts": {
+        "AGE": 1891,
+        "DURATION": 1255,
+        "REL_TIME": 6192,
+        "FAMILY": 311,
+        "OTHER_IPI": 997
+      },
+      "source_record_counts": {
+        "IMCS21": 30327,
+        "ReMeDi": 9898
+      },
+      "bytes": 29628369,
+      "sha256": "3a427b972aef3d63c4d4d74c61327f249929c36d88e559d32083c04d744e109e"
+    },
+    "dev": {
+      "records": 13051,
+      "records_with_spans": 2548,
+      "records_without_spans": 10503,
+      "spans": 3383,
+      "characters": 161721,
+      "max_text_length": 199,
+      "span_type_counts": {
+        "AGE": 559,
+        "DURATION": 444,
+        "REL_TIME": 2037,
+        "FAMILY": 81,
+        "OTHER_IPI": 262
+      },
+      "source_record_counts": {
+        "IMCS21": 10666,
+        "ReMeDi": 2385
+      },
+      "bytes": 9500087,
+      "sha256": "da25739a10ccabf1c1e234f30ddb0c13ac0c1bd114d48b9c4c518d6398d628aa"
+    },
+    "test": {
+      "records": 13717,
+      "records_with_spans": 2704,
+      "records_without_spans": 11013,
+      "spans": 3517,
+      "characters": 164088,
+      "max_text_length": 197,
+      "span_type_counts": {
+        "AGE": 586,
+        "DURATION": 435,
+        "REL_TIME": 2147,
+        "FAMILY": 91,
+        "OTHER_IPI": 258
+      },
+      "source_record_counts": {
+        "IMCS21": 11281,
+        "ReMeDi": 2436
+      },
+      "bytes": 10015032,
+      "sha256": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76"
+    }
+  },
+  "totals": {
+    "records": 66993,
+    "records_with_spans": 13122,
+    "records_without_spans": 53871,
+    "spans": 17546,
+    "characters": 837645,
+    "span_type_counts": {
+      "AGE": 3036,
+      "DURATION": 2134,
+      "REL_TIME": 10376,
+      "FAMILY": 483,
+      "OTHER_IPI": 1517
+    },
+    "source_record_counts": {
+      "IMCS21": 52274,
+      "ReMeDi": 14719
+    }
+  },
+  "split_policy": {
+    "source_splits_preserved": true,
+    "train_dev_test_isolated": true,
+    "test_label_status": "single_annotator_manually_verified_labels",
+    "test_correction_version": "corrected-v2",
+    "tests_generated_after_review": true
+  },
+  "positive_span_storage": "The reviewed sidecar stores positive character spans only; O labels are derived as the complement during BIO export.",
+  "duplicate_summary": {
+    "groups_with_more_than_one_record": 0,
+    "groups_spanning_multiple_splits": 0,
+    "policy": "Duplicates are retained and reported because the official source splits are preserved; duplicate-group-aware analysis is included in the limitations."
+  },
+  "warnings": [
+    "The label set has a high proportion of O characters and short O-only records.",
+    "The corpus comes from a single annotator and has no clinician adjudication.",
+    "The local IMCS21 materials do not state an explicit redistribution license."
+  ]
+}

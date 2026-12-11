@@ -1,0 +1,53 @@
+{
+  "protocol_version": "dm-project-corrected-v2",
+  "primary_system": "C2_single_stage",
+  "primary_model": "bert-base-chinese full fine-tuning",
+  "splits": {
+    "train": "02_processed_data/train.jsonl",
+    "dev": "02_processed_data/dev.jsonl",
+    "test": "02_processed_data/test.jsonl"
+  },
+  "evaluation": {
+    "kind": "post_test_label_corrected_evaluation",
+    "blind_holdout": false,
+    "test_opened_before_correction": true,
+    "corrected_test_run_count": 1,
+    "rerun_permitted": false,
+    "primary_metric": "strict_typed_span_micro_f1",
+    "secondary_metrics": [
+      "boundary_only_f1",
+      "typed_span_macro_f1",
+      "per_class_precision_recall_f1",
+      "o_only_record_false_positive_rate",
+      "confusion_matrix"
+    ]
+  },
+  "experiments": {
+    "RQ1A": [
+      "C1_char_1_3gram_crf",
+      "C2_single_stage",
+      "C3_medbert_frozen_encoder",
+      "C4_single_stage"
+    ],
+    "RQ1B": [
+      "S1_tfidf_char_1_3_lr",
+      "S2_tfidf_char_1_3_linear_svm",
+      "S3_medbert_context_linear"
+    ],
+    "RQ1C": [
+      "C2_single_stage",
+      "C2_boundary_S3_category",
+      "C4_boundary_S3_category"
+    ],
+    "RQ2": [
+      "T1_tfidf_svd_kmeans",
+      "M1_medbert_context_kmeans"
+    ],
+    "RQ3": [
+      "Random",
+      "B0",
+      "B1"
+    ]
+  },
+  "selection_policy": "Dev is used for model and threshold selection. The corrected Test is used only for the final descriptive evaluation and cannot revise the pre-specified primary system."
+}

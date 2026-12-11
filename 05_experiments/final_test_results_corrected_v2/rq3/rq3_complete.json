@@ -1,0 +1,95 @@
+{
+  "artifact": "rq3-link-analysis",
+  "status": "PASS_TEST",
+  "split": "test",
+  "test_opened": true,
+  "seed": 42,
+  "candidate_count": 100,
+  "bootstrap_iterations": 2000,
+  "random_repeats": 50,
+  "audit": {
+    "artifact": "rq3-test-linkage-audit",
+    "split": "test",
+    "linkage_dialogues": 811,
+    "processed_imcs_dialogues": 811,
+    "dialogue_intersection": 811,
+    "dialogues_with_any_reviewed_ipi": 709,
+    "dialogues_without_reviewed_ipi": 102,
+    "reviewed_span_count": 2564,
+    "span_type_counts": {
+      "AGE": 275,
+      "DURATION": 353,
+      "FAMILY": 70,
+      "OTHER_IPI": 38,
+      "REL_TIME": 1828
+    },
+    "dialogue_type_counts": {
+      "AGE": 230,
+      "DURATION": 236,
+      "FAMILY": 57,
+      "OTHER_IPI": 25,
+      "REL_TIME": 630
+    },
+    "span_count_distribution": {
+      "0": 102,
+      "1": 142,
+      "2": 149,
+      "3": 127,
+      "4": 108,
+      "5": 57,
+      "6": 37,
+      "7": 29,
+      "8": 15,
+      "9": 13,
+      "10": 14,
+      "11": 7,
+      "12": 2,
+      "13": 5,
+      "14": 2,
+      "15": 2
+    },
+    "unique_public_profile_count_all_five": 591,
+    "duplicate_public_profile_group_count": 40,
+    "missing_reviewed_record_ids": 0,
+    "extra_processed_record_ids": 0,
+    "diagnosis_used_for_scoring": false,
+    "test_opened": true,
+    "checks_passed": true
+  },
+  "headline_metrics": {
+    "random": {
+      "patient_top1": 0.009647390691114244,
+      "patient_top5": 0.04953455571227081,
+      "mrr": 0.05170635925786069,
+      "disease_vote_top1": 0.12169252468265163,
+      "disease_vote_top5": 0.13060648801128352
+    },
+    "B0_ALL_FIVE": {
+      "patient_top1": 0.9167842031029619,
+      "patient_top5": 0.9943582510578279,
+      "mrr": 0.9476643831016186,
+      "disease_vote_top1": 0.926657263751763,
+      "disease_vote_top5": 0.6346967559943583
+    },
+    "B1_ALL_FIVE": {
+      "patient_top1": 0.8956276445698167,
+      "patient_top5": 0.995768688293371,
+      "mrr": 0.937131439317617,
+      "disease_vote_top1": 0.9083215796897038,
+      "disease_vote_top5": 0.6064880112834978
+    }
+  },
+  "method_scope": [
+    "Random",
+    "B0",
+    "B1"
+  ],
+  "outputs": [
+    "rq3_candidate_pool_manifest.json",
+    "rq3_data_audit.json",
+    "rq3_field_ablation.csv",
+    "rq3_field_ablation.svg",
+    "rq3_linkage_metrics.svg",
+    "rq3_metrics.csv"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "artifact": "corrected-test-evaluation-complete",
+  "status": "COMPLETED",
+  "evaluation_kind": "post_test_label_corrected_evaluation",
+  "test_opened_before_correction": true,
+  "blind_holdout": false,
+  "run_id": "20261127T144505Z",
+  "split": "test",
+  "corrected_test_run_count": 1,
+  "primary_system": "C2_single_stage",
+  "label_status": "single_annotator_manually_verified_labels",
+  "annotation_count": 1,
+  "human_gold": false,
+  "protocol_sha256": "21c866bf99e6bb81f969a51ba7dbe86b1eb6b1b7203bcb98525466c60947f0eb",
+  "seal_sha256": "e444936a854488d705e9eeb9225be876c086524efd4efc28d84eb5e3b2a925d5",
+  "test_sha256": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76",
+  "completed_at_utc": "2026-11-27T14:46:01.326859+00:00"
+}

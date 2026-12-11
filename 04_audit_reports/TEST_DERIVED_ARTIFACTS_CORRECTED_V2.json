@@ -1,0 +1,44 @@
+{
+  "artifact": "corrected-test-derived-artifacts-v2",
+  "status": "COMPLETED",
+  "source_test": {
+    "path": "02_processed_data/test.jsonl",
+    "sha256": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76",
+    "records": 13717,
+    "spans": 3517
+  },
+  "token_length": {
+    "min": 4,
+    "p50": 11,
+    "p90": 24.0,
+    "p99": 48.0,
+    "max": 197
+  },
+  "over_512_records": 0,
+  "exact_span_alignments": 3517,
+  "partial_span_alignments": 0,
+  "missing_span_alignments": 0,
+  "outputs": [
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_bert_bio.jsonl",
+      "bytes": 15420827,
+      "sha256": "d165608add076a09bcefaf2cd024d848d26e364e06f4cb77ec1fb27b7b1f4ade"
+    },
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_char_bio.jsonl",
+      "bytes": 8981343,
+      "sha256": "02b7156ec469f936f988d090a08177f289c3904ce2f165525a541ddd9f3ef813"
+    },
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_span_context.jsonl",
+      "bytes": 2938968,
+      "sha256": "958de7b9193755664aa189054cbfc5393b6f30e87cb36fe7ec1288dccd73a521"
+    },
+    {
+      "path": "05_experiments/derived_test_corrected_v2/test_tokenizer_span_audit.jsonl",
+      "bytes": 3741889,
+      "sha256": "3659b30e6ab50b5ca5f6a61f0ae670a294df6466ad551c7fa4b143250cdce20e"
+    }
+  ],
+  "train_dev_modified": false
+}

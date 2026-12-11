@@ -1,0 +1,92 @@
+{
+  "artifact": "tokenizer-and-span-alignment-audit-v2",
+  "tokenizer": {
+    "name": "bert-base-chinese WordPiece",
+    "max_model_length": 512,
+    "shared_vocabulary_note": "The local MedBERT directory and the Chinese BERT directory use the same vocab.txt hash in the original workspace audit.",
+    "special_tokens": [
+      "[CLS]",
+      "[SEP]"
+    ]
+  },
+  "alignment_definition": "Exact means every non-whitespace character in the reviewed span is covered and no WordPiece token crosses the span boundary.",
+  "policy": {
+    "input_granularity": "one dialogue utterance per model input",
+    "special_tokens": "label_id=-100 and loss_mask=0",
+    "boundary_crossing_token": "label_id=-100 and loss_mask=0",
+    "truncation": "not applied silently; every record is checked before use"
+  },
+  "by_split": {
+    "train": {
+      "records": 40225,
+      "char_bio_rows": 40225,
+      "bert_bio_rows": 40225,
+      "span_context_rows": 10646,
+      "input_length_with_special_tokens": {
+        "min": 4,
+        "p50": 12,
+        "p90": 25.0,
+        "p99": 52.0,
+        "max": 179
+      },
+      "over_512_records": 0,
+      "over_512_rate": 0.0,
+      "spans": 10646,
+      "exact_span_alignments": 10645,
+      "partial_span_alignments": 1,
+      "missing_span_alignments": 0,
+      "ignored_boundary_tokens": 1,
+      "truncated_span_count": 0
+    },
+    "dev": {
+      "records": 13051,
+      "char_bio_rows": 13051,
+      "bert_bio_rows": 13051,
+      "span_context_rows": 3383,
+      "input_length_with_special_tokens": {
+        "min": 4,
+        "p50": 12,
+        "p90": 25,
+        "p99": 51.5,
+        "max": 201
+      },
+      "over_512_records": 0,
+      "over_512_rate": 0.0,
+      "spans": 3383,
+      "exact_span_alignments": 3383,
+      "partial_span_alignments": 0,
+      "missing_span_alignments": 0,
+      "ignored_boundary_tokens": 0,
+      "truncated_span_count": 0
+    },
+    "test": {
+      "records": 13717,
+      "char_bio_rows": 13717,
+      "bert_bio_rows": 13717,
+      "span_context_rows": 3517,
+      "input_length_with_special_tokens": {
+        "min": 4,
+        "p50": 11,
+        "p90": 24.0,
+        "p99": 48.0,
+        "max": 197
+      },
+      "over_512_records": 0,
+      "over_512_rate": 0.0,
+      "spans": 3517,
+      "exact_span_alignments": 3517,
+      "partial_span_alignments": 0,
+      "missing_span_alignments": 0,
+      "ignored_boundary_tokens": 0,
+      "truncated_span_count": 0
+    }
+  },
+  "totals": {
+    "records": 66993,
+    "over_512_records": 0,
+    "spans": 17546,
+    "exact_span_alignments": 17545,
+    "partial_span_alignments": 1,
+    "missing_span_alignments": 0
+  }
+}

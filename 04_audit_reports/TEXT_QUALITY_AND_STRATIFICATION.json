@@ -1,0 +1,32 @@
+{
+  "artifact": "text-quality-and-stratification-v2",
+  "by_split": {
+    "train": {
+      "records": 40225,
+      "empty_texts": 0,
+      "mean_characters": 12.7243,
+      "median_characters": 10,
+      "max_characters": 177,
+      "o_character_ratio": 0.947026,
+      "short_text_records_le_10_chars": 21091
+    },
+    "dev": {
+      "records": 13051,
+      "empty_texts": 0,
+      "mean_characters": 12.3915,
+      "median_characters": 10,
+      "max_characters": 199,
+      "o_character_ratio": 0.945993,
+      "short_text_records_le_10_chars": 7106
+    },
+    "test": {
+      "records": 13717,
+      "empty_texts": 0,
+      "mean_characters": 11.9624,
+      "median_characters": 9,
+      "max_characters": 197,
+      "o_character_ratio": 0.944347,
+      "short_text_records_le_10_chars": 7692
+    }
+  }
+}

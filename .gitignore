@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+external_models/bert-base-chinese/
+external_models/medbert-base-wwm-chinese/
+external_models/*/pytorch_model.bin
+external_models/*/model.safetensors
+
+# Third-party medical dialogue data are not redistributed until the upstream
+# terms have been verified. See DATA_ACCESS.md and
+# 00_manifest/PROVENANCE_AND_LICENSE.md.
+01_raw_inputs/
+02_processed_data/
+05_experiments/derived_bio/
+05_experiments/derived_context/
+05_experiments/derived_linkage/
+05_experiments/derived_test_corrected_v2/
+05_experiments/final_test_results_corrected_v2/predictions/
+05_experiments/final_test_results_corrected_v2/rq2/rq2_test_cluster_examples.csv
+05_experiments/final_test_results_corrected_v2/rq2/rq2_test_cluster_keywords.csv
+05_experiments/final_test_results_corrected_v2/rq3/rq3_candidate_pools.jsonl
+
+# Cluster-keyword exports may contain dialogue-derived text. Publish only
+# aggregate cluster summaries that omit keyword lists.
+*.keywords.csv
+
+# Detailed per-record review files can contain fragments of medical dialogue.
+# They remain in the local audit workspace and are not published.
+00_manifest/*.docx
+04_audit_reports/DUPLICATE_SEMANTIC_REVIEW.jsonl
+04_audit_reports/POSTBUILD_CONTENT_AUDIT.json
+04_audit_reports/TEST_LABEL_CORRECTIONS_V2.csv

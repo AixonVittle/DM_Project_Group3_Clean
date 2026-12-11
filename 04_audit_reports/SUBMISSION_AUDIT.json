@@ -1,0 +1,24 @@
+{
+  "artifact": "course-package-submission-audit-v2",
+  "status": "PASS",
+  "errors": [],
+  "counts": {
+    "files": 105,
+    "docx": 1,
+    "pptx": 0,
+    "python_files": 15
+  },
+  "test": {
+    "records": 13717,
+    "spans": 3517,
+    "sha256": "e5592e55ae3950ffa7dcf3580a3782cdaf00f977ed5209c17f236556d19a1c76"
+  },
+  "checks": {
+    "no_pptx": true,
+    "one_docx": true,
+    "no_old_test_backup": true,
+    "no_old_test_directory": true,
+    "no_forbidden_deliverables": true
+  },
+  "scan_scope_note": "Numeric historical-count checks are applied to governance, code, audited metadata, results, and submission documents, not to the natural-language corpus where such digit strings can occur as ordinary clinical tokens."
+}

@@ -1,0 +1,7 @@
+﻿split,dataset_source,records,records_with_spans,spans,characters
+train,IMCS21,30327,5604,6942,365273
+train,ReMeDi,9898,2266,3704,146563
+dev,IMCS21,10666,1971,2456,128004
+dev,ReMeDi,2385,577,927,33717
+test,IMCS21,11281,2107,2564,129250
+test,ReMeDi,2436,597,953,34838

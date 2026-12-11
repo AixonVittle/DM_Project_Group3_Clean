@@ -1,0 +1,77 @@
+{
+  "artifact": "duplicate-audit-course-package-v2",
+  "exact_raw_text_overlap": {
+    "train_dev": {
+      "id_overlap": 0,
+      "text_overlap": 0,
+      "dialogue_overlap": 0
+    },
+    "train_test": {
+      "id_overlap": 0,
+      "text_overlap": 0,
+      "dialogue_overlap": 0
+    },
+    "dev_test": {
+      "id_overlap": 0,
+      "text_overlap": 0,
+      "dialogue_overlap": 0
+    }
+  },
+  "semantic_review": {
+    "path": "04_audit_reports\\DUPLICATE_SEMANTIC_REVIEW.jsonl",
+    "sha256": "cf9ed0f49ddd42a7138cf5425448a9308fb8440e917397c9641e5171417aaf2e",
+    "rows": 55,
+    "review_status": "all_entries_resolved",
+    "expected_risk_items": 49,
+    "provided_risk_items": 55,
+    "all_expected_risk_items_resolved": true,
+    "missing_risk_ids": [],
+    "unknown_ledger_ids": [],
+    "historical_completed_review_ids": [
+      "ND00419",
+      "ND00736",
+      "ND00766",
+      "ND00778",
+      "ND01283",
+      "ND22426"
+    ],
+    "historical_review_policy": "Completed adjudications remain in the immutable review ledger even when a later label correction makes the original span signature conflict disappear.",
+    "unresolved_risk_ids": []
+  },
+  "normalized_duplicates": {
+    "normalization": "NFKC + casefold + remove Unicode whitespace/punctuation/symbol/control",
+    "within_split_groups": 299,
+    "within_split_affected_records": 609,
+    "cross_split_groups": 609,
+    "cross_split_affected_records": 1893,
+    "cross_split_groups_with_inconsistent_span_signature": 1,
+    "resolved_cross_split_groups": 609,
+    "cross_split_groups_resolved_by_semantic_review": 7,
+    "unresolved_cross_split_groups": 0,
+    "non_destructive_policy": "Retain all records and expose stable duplicate groups for group-aware/duplicate-robust evaluation. Do not delete normalized or near duplicates automatically."
+  },
+  "near_duplicates": {
+    "method": "64-permutation MinHash + 16x4 LSH bands + exact Jaccard",
+    "character_shingle_size": "3 (2 or 1 for very short text)",
+    "jaccard_threshold": 0.85,
+    "unique_normalized_texts": 65399,
+    "candidate_pairs_after_lsh": 41150,
+    "near_duplicate_pairs": 89,
+    "within_split_pairs": 41,
+    "cross_split_pairs": 48,
+    "cross_split_pairs_resolved_by_semantic_review": 48,
+    "unresolved_cross_split_pairs": 0,
+    "lsh_buckets_skipped_for_size": 0,
+    "maximum_lsh_bucket_size": 100
+  },
+  "resolved_cross_split_groups": 609,
+  "unresolved_cross_split_groups": 0,
+  "resolved_cross_split_pairs": 48,
+  "unresolved_cross_split_pairs": 0,
+  "unresolved_duplicate_review_items": 0,
+  "duplicate_policy": {
+    "model_training": "do not delete normalized or near duplicates without manual review",
+    "test_freeze": "cross-split duplicate risks are logged and must be resolved before final test reporting",
+    "exact_duplicates": "preprocess.py keeps test over dev over train and logs drops"
+  }
+}

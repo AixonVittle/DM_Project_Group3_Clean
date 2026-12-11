@@ -1,0 +1,3 @@
+﻿model_id,gold_spans,predicted_spans,o_only_records,boundary_matched_gold_spans,stage2_category_correct,stage4_strict_true_positive,s3_unchanged_correct,stage2_boundary_false_negative,false_negative,boundary_false_positive,false_positive,o_only_false_positive_records,stage2_category_error,s3_rescued,stage4_category_error,s3_regressed,s3_still_wrong,stage2_boundary_false_positive,stage2_boundary_errors_total,category_decisions_after_boundary_match
+C2_boundary_S3_category,3517,3470,11013,3363,3338,3343,3325,154,154,107,107,44,25,18,20,13,7,107,261,3363
+C4_boundary_S3_category,3517,3476,11013,3357,3329,3338,3316,160,160,119,119,51,28,22,19,13,6,119,279,3357

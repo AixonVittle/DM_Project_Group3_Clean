@@ -1,0 +1,22 @@
+{
+  "project_name": "IMCS21-ReMeDi Chinese Medical IPI",
+  "language": "zh",
+  "allowed_entity_types": [
+    "AGE",
+    "DURATION",
+    "REL_TIME",
+    "FAMILY",
+    "OTHER_IPI"
+  ],
+  "min_chars": 2,
+  "max_chars": 510,
+  "remedi_dev_ratio": 0.15,
+  "remedi_test_ratio": 0.15,
+  "expected_raw_sha256": {
+    "01_raw_inputs/IMCS21/imcs21.rar": "779e75f2e8969a58e2e3e144dca66f8ea536112750fdabc187bea9aff4660fef",
+    "01_raw_inputs/IMCS21/dataset/train.json": "2760c987d0f438785992ed7e7a622ea1a45ad9231506f4f926e8dce840d3d117",
+    "01_raw_inputs/IMCS21/dataset/dev.json": "e1c354383a9b3769015411651ad362ce4bd8fb4944cf46fe1114b474ab9bee80",
+    "01_raw_inputs/IMCS21/dataset/test.json": "f199417a41dc25525f58c2822c3620240cda0df97c2275cbba03387ce09e2ca2",
+    "01_raw_inputs/ReMeDi/ReMeDi-base.json": "b27b6b1222255cc87cbc6cc0fb6ce7de98e0b6341f5ea61892bb92f247383458"
+  }
+}
